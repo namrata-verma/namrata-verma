@@ -52,25 +52,12 @@ Strategic PMO & digital transformation practitioner with hands-on experience del
 - Designed AI-augmented campaign analytics, boosting engagement 25%, TikTok growth 30%, Instagram growth 20%.
 - Deployed responsive web UX with Publii CMS for better mobile conversions and SEO.
 - Supported crowdfunding (Figma/Miro wireframes), ROI modeling, and budget steering.
-
----
-
-## 💻 Projects
-
-### Pingpost – Full-Stack Social Media Platform
-
-- Backend APIs in Spring Boot, Hibernate/JPA, DTOs
-- Spring Security + JWT authentication & role-based access control
-- React + Redux Toolkit + Material UI frontend
-- Dockerized backend + database
-- JUnit + Testcontainers automated quality checks
-
 ---
 
 ## 🌐 Languages
 
 - English: C1 (Professional)
-- Deutsch: B2 (Professional)
+- Deutsch: C1 (Professional)
 
 ---
 
