@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://linkedin.com">
-    <img src="https://<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/38126c68-34bc-4f56-88c6-10ca69b3833a" />
+    <img src="<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/c05e4e5e-54a2-4862-a644-ec15f1ec21ad" />
 " alt="LinkedIn" />
   </a>
   <a href="mailto:namrataverma108@gmail.com">
@@ -19,6 +19,7 @@
     <img src="https://shields.io" alt="All Repositories" />
   </a>
 </p>
+
 
 
 🗣️ **Languages:** English (C1) · German (B2) · Hindi (Native)
