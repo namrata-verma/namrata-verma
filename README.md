@@ -10,16 +10,13 @@
   </a>
   &nbsp;&nbsp;
   <a href="mailto:namrataverma0810@gmail.com">
-    <img src="namrataverma0810@gmail.com" width="32" height="32" alt="Email" />
+    <img src="https://img.icons8.com/?size=100&id=qyRpAggnV0zH&format=png&color=000000" width="32" height="32" alt="Email" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://github.com">
-    <img src="https://shields.io" alt="Featured Case Study" />
+  <a href="https://github.com/namrata-verma?tab=repositories">
+    <img src="https://img.icons8.com/?size=100&id=ARy6tFUfwclb&format=png&color=000000" alt="Featured Case Study" />
   </a>
-  <a href="https://github.com">
-    <img src="https://shields.io" alt="All Repositories" />
-  </a>
-</p>
+
 
 
 
