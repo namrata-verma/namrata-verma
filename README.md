@@ -5,12 +5,12 @@
 **Program Governance · Stakeholder Alignment · SAP S/4HANA Rollouts · Power BI & Excel Reporting**
 
 <p align="center">
-  <a href="https://linkedin.com">
-    <img src="https://icons8.com" width="32" height="32" alt="LinkedIn" />
+  <a href="https://www.linkedin.com/in/namrataverma108/">
+    <img src="https://img.icons8.com/?size=100&id=xuvGCOXi8Wyg&format=png&color=000000" width="32" height="32" alt="LinkedIn" />
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="mailto:namrataverma0810@gmail.com">
-    <img src="https://icons8.com" width="32" height="32" alt="Email" />
+    <img src="https://img.icons8.com/?size=100&id=P7UIlhbpWzZm&format=png&color=000000" width="32" height="32" alt="Email" />
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://github.com/namrata-verma?tab=repositories">
