@@ -46,7 +46,7 @@ I specialize in program governance, stakeholder alignment, and transforming comp
 
 ### 📂 Key Projects & Portfolio
 
-* **[TransitEase Dubai — Airport Layover Rollout](https://github.com):** 10-week hybrid PMO governance pack (`Charter`, `RAID Log`, `Status Report`, `10-Slide Deck`).
+* **[TransitEase Dubai — Airport Layover Rollout](TransitEase-Dubai-PMO-Case-Study-)):** 10-week hybrid PMO governance pack (`Charter`, `RAID Log`, `Status Report`, `10-Slide Deck`).
 * **Commercial & Data Analytics:** Portfolio includes **Hotel Revenue & Operational Performance Review(https://github.com/namrata-verma/Hospitality_Revenue_Insights_Analysis)**, **ASOS Product Pricing Analysis(https://github.com/namrata-verma/ASOS_Analysis)**, and **Customer Segmentation(https://github.com/namrata-verma/Customer_shopping_behaviour_analysis)**
 ---
 
