@@ -4,9 +4,9 @@
 ### PMO Analyst · Business Analyst · Agile Project Coordinator
 **Program Governance · Stakeholder Alignment · SAP S/4HANA Rollouts · Power BI & Excel Reporting**
 
-[LinkedIn](https://linkedin.com)
-[Email](mailto:namrataverma108@gmail.com)
-[Featured Case Study](https://github.com)
+[LinkedIn](https://linkedin.com)/n
+[Email](mailto:namrataverma108@gmail.com)/n
+[Featured Case Study](https://github.com)/n
 [All Repositories](https://github.com)
 
 🗣️ **Languages:** English (C1) · German (B2.1 — TH Augsburg) · Hindi (Native)
