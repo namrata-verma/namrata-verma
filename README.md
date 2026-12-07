@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/namrataverma108/">
-    <img src="https://github.com" width="32" height="32" alt="LinkedIn" />
+    <img src="https://img.icons8.com/?size=100&id=xuvGCOXi8Wyg&format=png&color=000000" width="32" height="32" alt="LinkedIn" />
   </a>
   &nbsp;&nbsp;
   <a href="mailto:namrataverma0810@gmail.com">
