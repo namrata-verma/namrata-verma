@@ -6,8 +6,7 @@
 
 <p align="center">
   <a href="https://linkedin.com">
-    <img src="<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/c05e4e5e-54a2-4862-a644-ec15f1ec21ad" />
-" alt="LinkedIn" />
+    <img src="<img width="512" height="512" alt="linkedin" src="https://github.com/user-attachments/assets/69d0fc7d-0922-4865-ad3f-c47a0a9df805" />" alt="LinkedIn" />
   </a>
   <a href="mailto:namrataverma108@gmail.com">
     <img src="https://shields.io" alt="Email" />
@@ -19,6 +18,7 @@
     <img src="https://shields.io" alt="All Repositories" />
   </a>
 </p>
+
 
 
 
