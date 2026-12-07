@@ -5,13 +5,14 @@
 **Program Governance · Stakeholder Alignment · SAP S/4HANA Rollouts · Power BI & Excel Reporting**
 
 <p align="center">
-  <a href="(https://www.linkedin.com/in/namrataverma108/)">
-    <img src="https://github.com/user-attachments/assets/69d0fc7d-0922-4865-ad3f-c47a0a9df805" width="32" height="32" alt="LinkedIn" />
+  <a href="https://www.linkedin.com/in/namrataverma108/">
+    <img src="https://github.com" width="32" height="32" alt="LinkedIn" />
   </a>
   &nbsp;&nbsp;
-  <a href="mailto:namrataverma108@gmail.com">
-    <img src="https://shields.io" alt="Email" />
+  <a href="mailto:namrataverma0810@gmail.com">
+    <img src="namrataverma0810@gmail.com" width="32" height="32" alt="Email" />
   </a>
+  &nbsp;&nbsp;
   <a href="https://github.com">
     <img src="https://shields.io" alt="Featured Case Study" />
   </a>
@@ -19,6 +20,7 @@
     <img src="https://shields.io" alt="All Repositories" />
   </a>
 </p>
+
 
 
 
