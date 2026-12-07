@@ -4,12 +4,12 @@
 ### PMO Analyst · Business Analyst · Agile Project Coordinator
 **Program Governance · Stakeholder Alignment · SAP S/4HANA Rollouts · Power BI & Excel Reporting**
 
-[![LinkedIn]](https://linkedin.com)
-[![Email](https://shields.io)](mailto:namrataverma108@gmail.com)
-[![Featured Case Study](https://shields.io)](https://github.com)
-[![All Repositories](https://shields.io)](https://github.com)
+[LinkedIn](https://linkedin.com)
+[Email](mailto:namrataverma108@gmail.com)
+[Featured Case Study](https://github.com)
+[All Repositories](https://github.com)
 
-📍 **Target Locations:** Dubai · Abu Dhabi · Riyadh · Doha · Remote | 🗣️ **Languages:** English (C1) · German (B2.1 — TH Augsburg) · Hindi (Native)
+🗣️ **Languages:** English (C1) · German (B2.1 — TH Augsburg) · Hindi (Native)
 
 </div>
 
@@ -20,7 +20,7 @@
 I specialize in program governance, stakeholder alignment, and transforming complex workflows into clear milestones, RAID logs, and automated dashboards. Experienced across corporate PMO, digital transformation, and business intelligence teams in Germany (Easyfairs, Sofico, BSH, Krones AG, B Horizon GmbH).
 
 * **Certifications:** Professional Scrum Master™ I (`PSM I®`) · `PMI Kickoff™ Predictive` · One Million Prompters (`Dubai Future Foundation`)
-* **Open to:** PMO Analyst, Business Analyst, Project Coordinator, and Digital Transformation roles in the GCC and Remote.
+* **Open to:** PMO Analyst, Business Analyst, Project Coordinator, and Digital Transformation roles.
 
 ---
 
@@ -36,8 +36,7 @@ I specialize in program governance, stakeholder alignment, and transforming comp
 ### 📂 Key Projects & Portfolio
 
 * **[TransitEase Dubai — Airport Layover Rollout](https://github.com):** 10-week hybrid PMO governance pack (`Charter`, `RAID Log`, `Status Report`, `10-Slide Deck`).
-* **Commercial & Data Analytics:** Portfolio includes *Hotel Revenue & Operational Performance Review*, *ASOS Product Pricing Analysis*, *Customer Segmentation*, and *Diabetes Prediction (ML)*.
-
+* **Commercial & Data Analytics:** Portfolio includes *Hotel Revenue & Operational Performance Review*, *ASOS Product Pricing Analysis*, and *Customer Segmentation*
 ---
 
 ### 💼 Corporate Experience (Germany)
