@@ -5,7 +5,7 @@
 **Program Governance · Stakeholder Alignment · SAP S/4HANA Rollouts · Power BI & Excel Reporting**
 
 <p align="center">
-  <a href="https://linkedin.com">
+  <a href="[https://linkedin.com](https://www.linkedin.com/in/namrataverma108/)">
     <img src="https://github.com/user-attachments/assets/69d0fc7d-0922-4865-ad3f-c47a0a9df805" width="32" height="32" alt="LinkedIn" />
   </a>
   &nbsp;&nbsp;
