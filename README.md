@@ -4,12 +4,23 @@
 ### PMO Analyst · Business Analyst · Agile Project Coordinator
 **Program Governance · Stakeholder Alignment · SAP S/4HANA Rollouts · Power BI & Excel Reporting**
 
-[LinkedIn](https://linkedin.com)
-[Email](mailto:namrataverma108@gmail.com)
-[Featured Case Study](https://github.com)
-[All Repositories](https://github.com)
+<p align="center">
+  <a href="https://linkedin.com">
+    <img src="https://shields.io" alt="LinkedIn" />
+  </a>
+  <a href="mailto:namrataverma108@gmail.com">
+    <img src="https://shields.io" alt="Email" />
+  </a>
+  <a href="https://github.com">
+    <img src="https://shields.io" alt="Featured Case Study" />
+  </a>
+  <a href="https://github.com">
+    <img src="https://shields.io" alt="All Repositories" />
+  </a>
+</p>
 
-🗣️ **Languages:** English (C1) · German (B2.1 — TH Augsburg) · Hindi (Native)
+
+🗣️ **Languages:** English (C1) · German (B2) · Hindi (Native)
 
 </div>
 
