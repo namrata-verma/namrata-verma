@@ -1,5 +1,27 @@
 <div align="center">
 
+# 👋 Hi, I'm Namrata Verma
+### PMO Analyst · Business Analyst · Agile Project Coordinator
+**Program Governance · Stakeholder Alignment · SAP S/4HANA Rollouts · Power BI & Excel Reporting**
+
+[![LinkedIn](https://shields.io)](https://linkedin.com)
+[![Email](https://shields.io)](mailto:namrataverma108@gmail.com)
+[![Featured Case Study](https://shields.io)](https://github.com)
+[![All Repositories](https://shields.io)](https://github.com)
+
+</div>
+
+### 📊 Impact & Experience Overview
+* **Easyfairs (Munich):** Marketing Intelligence & Data Analyst building Alteryx/Tableau workflows and coordinating 500+ exhibitors with a 90% optimization rate.
+* **Sofico (Munich):** PMO Consultant supporting international software rollouts, Jira/Confluence tracking, and budget/invoice reconciliation.
+* **BSH (Regensburg):** PMO Analyst who built an automated Power BI milestone dashboard, cutting manual effort by 60% and improving milestone adherence by 15%.
+* **Krones AG (Neutraubling):** Digital Transformation Consultant supporting SAP S/4HANA rollouts, ADONIS/ReqSuite mappings, and 100+ SAP Enable Now training modules.
+* **B Horizon GmbH (Sinzing):** Social Media Marketing Analyst managing campaigns for sensor products with a 25% lift in engagement.
+
+*(Full structured markdown containing metric cards, project tables for PMO and Business Analysis, tool badges for Power BI, SAP, Python, and SQL, plus education credentials can be formatted and copied directly from your template script.)*
+
+<div align="center">
+
 # Namrata Verma
 ### PMO Analyst · Business Analyst · Agile Project Coordinator
 **Driving Cross-Functional Program Governance, ERP Rollouts & Executive BI Reporting**
