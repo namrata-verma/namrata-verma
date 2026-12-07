@@ -13,8 +13,8 @@
     <img src="https://icons8.com" width="32" height="32" alt="Email" />
   </a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com">
-    <img src="https://icons8.com" width="32" height="32" alt="GitHub" />
+  <a href="https://github.com/namrata-verma?tab=repositories">
+    <img src="https://img.icons8.com/?size=100&id=ARy6tFUfwclb&format=png&color=000000" width="32" height="32" alt="GitHub" />
   </a>
 </p>
 
