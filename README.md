@@ -30,7 +30,7 @@
 
 I specialize in program governance, stakeholder alignment, and transforming complex workflows into clear milestones, RAID logs, and automated dashboards. Experienced across corporate PMO, digital transformation, and business intelligence teams in Germany (Easyfairs, Sofico, BSH, Krones AG, B Horizon GmbH).
 
-* **Certifications:** Professional Scrum Master™ I (`PSM I®`) · `PMI Kickoff™ Predictive` · One Million Prompters (`Dubai Future Foundation`)
+* **Certifications:** Agile/Scrum Delivery (PSM I) · `PMI Kickoff™ Predictive` · One Million Prompters (`Dubai Future Foundation`)
 * **Open to:** PMO Analyst, Business Analyst, Project Coordinator, and Digital Transformation roles.
 
 ---
